@@ -44,7 +44,7 @@ src/
 
 Boshqa muhim fayllar:
 
-- `.env` / `.env.example` → `VITE_API_BASE_URL`
+- `.env` / `.env.example` → `REACT_API_BASE_URL`
 - `.github/workflows/ci.yml` → GitHub da `npm ci` + `npm run build`
 - `samples/` → README dagi screenshotlar
 - `vite.config.js` → Vite + React plugin
@@ -57,7 +57,7 @@ Boshqa muhim fayllar:
 2. `.env` da:
 
 ```env
-VITE_API_BASE_URL=http://localhost:8000/api
+REACT_API_BASE_URL=http://localhost:8000/api
 ```
 
 3. `npm install` → paketlar.
@@ -86,7 +86,7 @@ createRoot(document.getElementById("root")).render(
 
 ```js
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL,
+  baseURL: import.meta.env.REACT_API_BASE_URL,
 });
 ```
 

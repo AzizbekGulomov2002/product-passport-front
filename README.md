@@ -1,23 +1,22 @@
 # Product Passport Front
 
-Simple React app for Digital Product Passport.
+React JS app for Digital Product Passport.
 
 Backend must run first: `http://localhost:8000`
 
-## .env example
+## .env sample
 
 Create a file named `.env` in the project root:
 
 ```env
-VITE_API_BASE_URL=http://localhost:8000/api
+REACT_API_BASE_URL=http://localhost:8000/api
 ```
 
-## How to run
+## How to run it
 
-1. Copy env file and install packages:
+1. Copying .env file and install package:
 
 ```bash
-cp .env.example .env
 npm install
 ```
 
@@ -55,21 +54,17 @@ npm run dev
 
 ## Pages
 
-- `/onboard` — create organization
-- `/login` — login
-- `/dashboard` — numbers
-- `/users` — admin only
-- `/products` — product list
-- `/products/new` — new product
-- `/products/:id` — edit product
-- `/passport/:publicId` — public passport
+- /onboard — create organization
+- /login — login
+- /dashboard — numbers
+- /users — admin only
+- /products — product list
+- /products/new — new product
+- /products/:id — edit product
+- /passport/:publicId — public passport
 
 ## Build
 
 ```bash
 npm run build
 ```
-
-## Deploy
-
-Build the app. Put the `dist` folder on a static host. Set `VITE_API_BASE_URL` before build.
