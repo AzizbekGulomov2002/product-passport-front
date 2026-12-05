@@ -9,7 +9,7 @@ Backend must run first: `http://localhost:8000`
 Create a file named `.env` in the project root:
 
 ```env
-REACT_API_BASE_URL=http://localhost:8000/api
+VITE_API_BASE_URL=http://localhost:8000/api
 ```
 
 ## How to run it
